@@ -1,4 +1,4 @@
-            <img src="" alt="Logo de Perfil" class="profile-img">
+            <img src="lv_0_20261006201443.gif" alt="Logo de Perfil" class="profile-img">
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Olá%2C+eu+sou+pointerbr;Eu+sou+estudante+de+cybersgurança;Offensive+%26+Defensive+Security;Eu+sou+do+Brasil)](https://git.io/typing-svg)
